@@ -1,0 +1,31 @@
+{
+  "//": "Example MCP client config (Claude Desktop / Claude Code). Copy the entries you want.",
+  "//1": "Everyday entry: read + safe writes. Replace MA_URL and MA_TOKEN.",
+  "//2": "Admin entry: same server, extra gates on — add it only when doing account maintenance.",
+  "mcpServers": {
+    "music-assistant": {
+      "command": "music-assistant-mcp-plus",
+      "env": {
+        "MA_URL": "http://homeassistant.local:8095",
+        "MA_TOKEN": "REPLACE_WITH_YOUR_TOKEN"
+      }
+    },
+    "music-assistant-readonly": {
+      "command": "music-assistant-mcp-plus",
+      "env": {
+        "MA_URL": "http://homeassistant.local:8095",
+        "MA_TOKEN": "REPLACE_WITH_YOUR_TOKEN",
+        "MA_READ_ONLY": "true"
+      }
+    },
+    "music-assistant-admin": {
+      "command": "music-assistant-mcp-plus",
+      "env": {
+        "MA_URL": "http://homeassistant.local:8095",
+        "MA_TOKEN": "REPLACE_WITH_YOUR_TOKEN",
+        "MA_ENABLE_ADMIN": "true",
+        "MA_ENABLE_RAW": "true"
+      }
+    }
+  }
+}
